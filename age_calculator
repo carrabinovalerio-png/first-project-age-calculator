@@ -1,0 +1,6 @@
+print("Benvenuto nel calcolatore della tua età")
+anno_di_nascita = input("Inserisci il tuo anno di nascita\n")
+print("Sei nato nel " + anno_di_nascita)
+anno_corrente = input("Inserisci l'anno corrente\n")
+print("Ti trovi nel " + anno_corrente + " \n")
+print = int(anno_corrente) - int(anno_di_nascita)
